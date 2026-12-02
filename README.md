@@ -1,6 +1,5 @@
 # Predicting next-month vegetation fires in Italy from NASA FIRMS data
 
-CA2 for DBMS71008 Data Analytics (MTU Kerry, Tralee). An individual CRISP-DM project by Daniel Kramnov.
 
 **Question:** can a grid cell's own and neighbouring fire history predict whether it will have a satellite-detected vegetation fire next month?
 
@@ -19,23 +18,13 @@ Open `notebooks/CA2_Wildfire_Prediction.ipynb` in Google Colab and choose **Runt
 
 ```
 notebooks/   main CRISP-DM notebook
-data/        data access instructions (raw files are downloaded, not committed)
+data/        data access instructions
 docs/        prior work this project builds on
 ```
 
 ## Prior work
 
 This project builds on the NASA Space Apps 2026 hackathon project Flame Nebula, where I was part of the team. What came from there and what is new is listed in [docs/prior_work.md](docs/prior_work.md).
-
-## Status
-
-- [x] Business Understanding
-- [x] Data collection
-- [ ] Data Understanding
-- [ ] Data Preparation
-- [ ] Modelling
-- [ ] Evaluation and Deployment
-- [ ] Paper
 
 ## Licence
 
